@@ -10,6 +10,8 @@
 [![Windows](https://img.shields.io/badge/Windows-Win32%20Native-0078D6?style=for-the-badge&logo=windows&logoColor=white)](pc-server/win_control.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
+> 📖 **[Читать полный пошаговый туториал (TUTORIAL.md)](TUTORIAL.md)** • 📦 **[Скачать готовый APK (Releases)](../../releases)**
+
 </div>
 
 ---
