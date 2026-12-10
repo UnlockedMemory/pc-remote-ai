@@ -1,0 +1,22 @@
+# Python / PC Server
+pc-server/.venv/
+pc-server/__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Android / Gradle
+android-app/.gradle/
+android-app/.idea/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+android-app/captures/
+android-app/.cxx/
+*.iml
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
